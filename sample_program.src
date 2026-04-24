@@ -1,0 +1,10 @@
+int x = 10;
+int y = x;
+int z = 5 * 4;
+int a = y + 0;
+int b = a * 2;
+int c = (z + a) * 1;
+print(b);
+print(c);
+return c;
+print(999);
